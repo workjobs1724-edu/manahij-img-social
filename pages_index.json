@@ -1,0 +1,343 @@
+{
+ "note": "page index: every book page published, by grade and term",
+ "subjects": {
+  "social": "الدراسات الاجتماعية",
+  "life": "المهارات الحياتية والأسرية"
+ },
+ "image_base": {
+  "social": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/",
+  "life": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/"
+ },
+ "books": [
+  {
+   "subject": "social",
+   "grade": 4,
+   "term": 1,
+   "pages": [
+    1,
+    109
+   ],
+   "count": 109,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 4,
+   "term": 2,
+   "pages": [
+    110,
+    228
+   ],
+   "count": 119,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 5,
+   "term": 1,
+   "pages": [
+    1,
+    101
+   ],
+   "count": 101,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 5,
+   "term": 2,
+   "pages": [
+    102,
+    179
+   ],
+   "count": 78,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 6,
+   "term": 1,
+   "pages": [
+    1,
+    107
+   ],
+   "count": 107,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 6,
+   "term": 2,
+   "pages": [
+    108,
+    190
+   ],
+   "count": 83,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 7,
+   "term": 1,
+   "pages": [
+    1,
+    146
+   ],
+   "count": 146,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t1/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 7,
+   "term": 2,
+   "pages": [
+    147,
+    258
+   ],
+   "count": 112,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 8,
+   "term": 1,
+   "pages": [
+    1,
+    162
+   ],
+   "count": 162,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t1/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 8,
+   "term": 2,
+   "pages": [
+    163,
+    312
+   ],
+   "count": 150,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 9,
+   "term": 1,
+   "pages": [
+    1,
+    168
+   ],
+   "count": 168,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p001.webp"
+  },
+  {
+   "subject": "social",
+   "grade": 9,
+   "term": 2,
+   "pages": [
+    169,
+    313
+   ],
+   "count": 145,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 1,
+   "term": 1,
+   "pages": [
+    1,
+    82
+   ],
+   "count": 82,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g1/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 1,
+   "term": 2,
+   "pages": [
+    1,
+    82
+   ],
+   "count": 82,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g1/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 2,
+   "term": 1,
+   "pages": [
+    1,
+    74
+   ],
+   "count": 74,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g2/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 2,
+   "term": 2,
+   "pages": [
+    1,
+    74
+   ],
+   "count": 74,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g2/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 3,
+   "term": 1,
+   "pages": [
+    1,
+    79
+   ],
+   "count": 79,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g3/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 3,
+   "term": 2,
+   "pages": [
+    1,
+    79
+   ],
+   "count": 79,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g3/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 4,
+   "term": 1,
+   "pages": [
+    1,
+    115
+   ],
+   "count": 115,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g4/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 4,
+   "term": 2,
+   "pages": [
+    116,
+    221
+   ],
+   "count": 106,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g4/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 5,
+   "term": 1,
+   "pages": [
+    1,
+    112
+   ],
+   "count": 112,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g5/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 5,
+   "term": 2,
+   "pages": [
+    113,
+    210
+   ],
+   "count": 98,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g5/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 6,
+   "term": 1,
+   "pages": [
+    1,
+    103
+   ],
+   "count": 103,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g6/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 6,
+   "term": 2,
+   "pages": [
+    104,
+    200
+   ],
+   "count": 97,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g6/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 7,
+   "term": 1,
+   "pages": [
+    1,
+    138
+   ],
+   "count": 138,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g7/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 7,
+   "term": 2,
+   "pages": [
+    139,
+    214
+   ],
+   "count": 76,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g7/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 8,
+   "term": 1,
+   "pages": [
+    1,
+    101
+   ],
+   "count": 101,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g8/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 8,
+   "term": 2,
+   "pages": [
+    102,
+    202
+   ],
+   "count": 101,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g8/t2/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 9,
+   "term": 1,
+   "pages": [
+    1,
+    105
+   ],
+   "count": 105,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g9/t1/p001.webp"
+  },
+  {
+   "subject": "life",
+   "grade": 9,
+   "term": 2,
+   "pages": [
+    106,
+    228
+   ],
+   "count": 123,
+   "url_pattern": "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-life@main/pages/g9/t2/p001.webp"
+  }
+ ]
+}

@@ -1,1 +1,1 @@
-# manahij-img-social
+Source images for the manahij book pages.

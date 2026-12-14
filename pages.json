@@ -72,7 +72,7 @@
    "title": "الدراسات الاجتماعيه",
    "pages": [
     12,
-    15
+    14
    ],
    "page_list": [
     12,
@@ -83,14 +83,12 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p012.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p013.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p014.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p015.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p014.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p012.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p013.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p014.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p015.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p014.webp"
    ],
    "lesson_id": "g4soc_01"
   },
@@ -101,7 +99,7 @@
    "unit": "الوحده االولي",
    "title": "الهويه الوطنيه",
    "pages": [
-    16,
+    15,
     19
    ],
    "page_list": [
@@ -111,12 +109,14 @@
     19
    ],
    "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p015.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p016.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p017.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p018.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p019.webp"
    ],
    "images_cdn": [
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p015.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p016.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p017.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p018.webp",
@@ -162,7 +162,7 @@
    "title": "الرموز الوطنيه",
    "pages": [
     24,
-    33
+    31
    ],
    "page_list": [
     24,
@@ -184,9 +184,7 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p028.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p029.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p030.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p031.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p032.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p033.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p031.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p024.webp",
@@ -196,9 +194,7 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p028.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p029.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p030.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p031.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p032.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p033.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p031.webp"
    ],
    "lesson_id": "g4soc_04"
   },
@@ -297,7 +293,7 @@
    "title": "الترتيب الزمني",
    "pages": [
     51,
-    57
+    53
    ],
    "page_list": [
     51,
@@ -311,20 +307,12 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p051.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p052.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p053.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p054.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p055.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p056.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p057.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p053.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p051.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p052.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p053.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p054.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p055.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p056.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p057.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p053.webp"
    ],
    "lesson_id": "g4soc_09"
   },
@@ -420,7 +408,7 @@
    "title": "الحركه",
    "pages": [
     79,
-    84
+    81
    ],
    "page_list": [
     79,
@@ -433,18 +421,12 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p079.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p080.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p081.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p082.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p083.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p084.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p081.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p079.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p080.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p081.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p082.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p083.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p084.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p081.webp"
    ],
    "lesson_id": "g4soc_15"
   },
@@ -513,7 +495,7 @@
    "title": "التبادل التجاري",
    "pages": [
     99,
-    105
+    103
    ],
    "page_list": [
     99,
@@ -529,18 +511,14 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p100.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p101.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p102.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p103.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p104.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p105.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t1/p103.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p099.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p100.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p101.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p102.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p103.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p104.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p105.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t1/p103.webp"
    ],
    "lesson_id": "g4soc_19"
   },
@@ -672,7 +650,7 @@
    "title": "الخريطه",
    "pages": [
     130,
-    136
+    133
    ],
    "page_list": [
     130,
@@ -687,19 +665,13 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p130.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p131.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p132.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p133.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p134.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p135.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p136.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p133.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p130.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p131.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p132.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p133.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p134.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p135.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p136.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p133.webp"
    ],
    "lesson_id": "g4soc_25"
   },
@@ -765,7 +737,7 @@
    "title": "العمل الجماعي",
    "pages": [
     150,
-    155
+    152
    ],
    "page_list": [
     150,
@@ -778,18 +750,12 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p150.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p151.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p152.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p153.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p154.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p155.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p152.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p150.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p151.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p152.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p153.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p154.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p155.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p152.webp"
    ],
    "lesson_id": "g4soc_29"
   },
@@ -801,7 +767,7 @@
    "title": "شبه الجزيره العربيه :الموقع والحضاره",
    "pages": [
     162,
-    169
+    165
    ],
    "page_list": [
     162,
@@ -817,21 +783,13 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p162.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p163.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p164.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p165.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p166.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p167.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p168.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p169.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p165.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p162.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p163.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p164.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p165.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p166.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p167.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p168.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p169.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p165.webp"
    ],
    "lesson_id": "g4soc_31"
   },
@@ -873,7 +831,7 @@
    "title": "الاثار",
    "pages": [
     174,
-    179
+    176
    ],
    "page_list": [
     174,
@@ -886,18 +844,12 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p174.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p175.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p176.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p177.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p178.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p179.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p176.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p174.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p175.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p176.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p177.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p178.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p179.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p176.webp"
    ],
    "lesson_id": "g4soc_34"
   },
@@ -936,7 +888,7 @@
    "title": "اولو ال عز م من الرسل",
    "pages": [
     189,
-    197
+    194
    ],
    "page_list": [
     189,
@@ -955,10 +907,7 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p191.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p192.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p193.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p194.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p195.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p196.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p197.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p194.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p189.webp",
@@ -966,10 +915,7 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p191.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p192.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p193.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p194.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p195.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p196.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p197.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p194.webp"
    ],
    "lesson_id": "g4soc_37"
   },
@@ -989,18 +935,8 @@
     206,
     207
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p204.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p205.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p206.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p207.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p204.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p205.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p206.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p207.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -1018,18 +954,8 @@
     210,
     211
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p208.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p209.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p210.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p211.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p208.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p209.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p210.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p211.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -1039,7 +965,7 @@
    "title": "الهجره الي المدينه المنوره",
    "pages": [
     212,
-    217
+    216
    ],
    "page_list": [
     212,
@@ -1054,16 +980,14 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p213.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p214.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p215.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p216.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p217.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p216.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p212.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p213.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p214.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p215.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p216.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p217.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p216.webp"
    ],
    "lesson_id": "g4soc_41"
   },
@@ -1086,24 +1010,8 @@
     223,
     224
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p218.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p219.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p220.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p221.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p222.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p223.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g4/t2/p224.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p218.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p219.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p220.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p221.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p222.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p223.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g4/t2/p224.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -1223,8 +1131,8 @@
    "unit": "الوحده االولي",
    "title": "الخليفه علي بن ابي طالب",
    "pages": [
-    25,
-    27
+    28,
+    31
    ],
    "page_list": [
     25,
@@ -1232,14 +1140,16 @@
     27
    ],
    "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p025.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p026.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p027.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p028.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p029.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p030.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p031.webp"
    ],
    "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p025.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p026.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p027.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p028.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p029.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p030.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p031.webp"
    ],
    "lesson_id": "g5soc_05"
   },
@@ -1307,8 +1217,8 @@
    "unit": "الوحده الثانيه",
    "title": "الحضاره الاسلاميه",
    "pages": [
-    41,
-    44
+    45,
+    49
    ],
    "page_list": [
     41,
@@ -1317,16 +1227,18 @@
     44
    ],
    "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p041.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p042.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p043.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p044.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p045.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p046.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p047.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p048.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p049.webp"
    ],
    "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p041.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p042.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p043.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p044.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p045.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p046.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p047.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p048.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p049.webp"
    ],
    "lesson_id": "g5soc_08"
   },
@@ -1364,8 +1276,8 @@
    "unit": "الوحده الثالثه",
    "title": "اجهزه الامن",
    "pages": [
-    55,
-    58
+    59,
+    61
    ],
    "page_list": [
     55,
@@ -1374,16 +1286,14 @@
     58
    ],
    "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p055.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p056.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p057.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p058.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p059.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p060.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p061.webp"
    ],
    "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p055.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p056.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p057.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p058.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p059.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p060.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p061.webp"
    ],
    "lesson_id": "g5soc_10"
   },
@@ -1485,7 +1395,7 @@
    "title": "الاوديه",
    "pages": [
     76,
-    82
+    79
    ],
    "page_list": [
     76,
@@ -1500,19 +1410,13 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p076.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p077.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p078.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p079.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p080.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p081.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p082.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p079.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p076.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p077.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p078.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p079.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p080.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p081.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p082.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p079.webp"
    ],
    "lesson_id": "g5soc_14"
   },
@@ -1523,8 +1427,8 @@
    "unit": "الوحده الرابعه",
    "title": "المناطق الاداريه",
    "pages": [
-    83,
-    96
+    97,
+    99
    ],
    "page_list": [
     83,
@@ -1543,36 +1447,14 @@
     96
    ],
    "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p083.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p084.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p085.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p086.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p087.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p088.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p089.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p090.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p091.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p092.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p093.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p094.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p095.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p096.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p097.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p098.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t1/p099.webp"
    ],
    "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p083.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p084.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p085.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p086.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p087.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p088.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p089.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p090.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p091.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p092.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p093.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p094.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p095.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p096.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p097.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p098.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t1/p099.webp"
    ],
    "lesson_id": "g5soc_16"
   },
@@ -1584,7 +1466,7 @@
    "title": "الخ دمات الحكوميه",
    "pages": [
     109,
-    114
+    111
    ],
    "page_list": [
     109,
@@ -1597,18 +1479,12 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p109.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p110.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p111.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p112.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p113.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p114.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p111.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p109.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p110.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p111.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p112.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p113.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p114.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p111.webp"
    ],
    "lesson_id": "g5soc_02_18"
   },
@@ -1650,7 +1526,7 @@
    "title": "توزيع السكان )العوامل الطبيعيه :التضاريس والمياه(",
    "pages": [
     128,
-    135
+    131
    ],
    "page_list": [
     128,
@@ -1666,21 +1542,13 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p128.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p129.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p130.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p131.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p132.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p133.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p134.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p135.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p131.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p128.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p129.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p130.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p131.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p132.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p133.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p134.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p135.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p131.webp"
    ],
    "lesson_id": "g5soc_02_22"
   },
@@ -1692,7 +1560,7 @@
    "title": "توزيع السكان )العوامل ال بش ريه(",
    "pages": [
     136,
-    138
+    139
    ],
    "page_list": [
     136,
@@ -1702,12 +1570,14 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p136.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p137.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p138.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p138.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p139.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p136.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p137.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p138.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p138.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p139.webp"
    ],
    "lesson_id": "g5soc_02_24"
   },
@@ -1803,7 +1673,7 @@
    "title": "النفط والمعادن",
    "pages": [
     154,
-    159
+    158
    ],
    "page_list": [
     154,
@@ -1818,16 +1688,14 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p155.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p156.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p157.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p158.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p159.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p158.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p154.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p155.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p156.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p157.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p158.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p159.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p158.webp"
    ],
    "lesson_id": "g5soc_02_28"
   },
@@ -1839,7 +1707,7 @@
    "title": "الزراعه والرعي",
    "pages": [
     166,
-    175
+    169
    ],
    "page_list": [
     166,
@@ -1857,25 +1725,13 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p166.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p167.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p168.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p169.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p170.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p171.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p172.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p173.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p174.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p175.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g5/t2/p169.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p166.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p167.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p168.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p169.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p170.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p171.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p172.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p173.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p174.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p175.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g5/t2/p169.webp"
    ],
    "lesson_id": "g5soc_02_29"
   },
@@ -1886,7 +1742,7 @@
    "unit": "الوحده االولي",
    "title": "مفهوم التاريخ",
    "pages": [
-    12,
+    10,
     14
    ],
    "page_list": [
@@ -1895,11 +1751,15 @@
     14
    ],
    "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p010.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p011.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p012.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p013.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p014.webp"
    ],
    "images_cdn": [
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p010.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p011.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p012.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p013.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p014.webp"
@@ -1914,7 +1774,7 @@
    "title": "المصطلحات التاريخيه",
    "pages": [
     15,
-    18
+    21
    ],
    "page_list": [
     15,
@@ -1926,13 +1786,19 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p015.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p016.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p017.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p018.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p018.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p019.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p020.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p021.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p015.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p016.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p017.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p018.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p018.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p019.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p020.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p021.webp"
    ],
    "lesson_id": "g6soc_01_02"
   },
@@ -1943,7 +1809,7 @@
    "unit": "الوحده الثانيه",
    "title": "شبه الجزيره العربيه قبل قيام الدوله السعوديه الاولي",
    "pages": [
-    24,
+    22,
     27
    ],
    "page_list": [
@@ -1953,12 +1819,16 @@
     27
    ],
    "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p022.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p023.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p024.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p025.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p026.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p027.webp"
    ],
    "images_cdn": [
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p022.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p023.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p024.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p025.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p026.webp",
@@ -1973,8 +1843,8 @@
    "unit": "الوحده الثانيه",
    "title": "تاسيس الدوله السعوديه الاولي",
    "pages": [
-    28,
-    37
+    54,
+    60
    ],
    "page_list": [
     28,
@@ -1989,28 +1859,22 @@
     37
    ],
    "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p028.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p029.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p030.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p031.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p032.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p033.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p034.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p035.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p036.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p037.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p054.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p055.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p056.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p057.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p058.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p059.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p060.webp"
    ],
    "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p028.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p029.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p030.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p031.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p032.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p033.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p034.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p035.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p036.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p037.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p054.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p055.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p056.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p057.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p058.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p059.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p060.webp"
    ],
    "lesson_id": "g6soc_01_07"
   },
@@ -2058,7 +1922,7 @@
    "title": "معارك الدفاع عن الدوله السعوديه الاولي",
    "pages": [
     44,
-    50
+    53
    ],
    "page_list": [
     44,
@@ -2076,7 +1940,10 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p047.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p048.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p049.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p050.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p050.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p051.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p052.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p053.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p044.webp",
@@ -2085,7 +1952,10 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p047.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p048.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p049.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p050.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p050.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p051.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p052.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p053.webp"
    ],
    "lesson_id": "g6soc_01_06"
   },
@@ -2096,7 +1966,7 @@
    "unit": "الوحده الثالثه",
    "title": "تاسيس الدوله السعوديه الثانيه",
    "pages": [
-    56,
+    54,
     60
    ],
    "page_list": [
@@ -2107,6 +1977,8 @@
     60
    ],
    "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p054.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p055.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p056.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p057.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p058.webp",
@@ -2114,6 +1986,8 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p060.webp"
    ],
    "images_cdn": [
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p054.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p055.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p056.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p057.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p058.webp",
@@ -2130,7 +2004,7 @@
    "title": "ائمه الدوله السعوديه الثانيه",
    "pages": [
     61,
-    66
+    71
    ],
    "page_list": [
     61,
@@ -2146,7 +2020,12 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p063.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p064.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p065.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p066.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p066.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p067.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p068.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p069.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p070.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p071.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p061.webp",
@@ -2154,7 +2033,12 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p063.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p064.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p065.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p066.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p066.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p067.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p068.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p069.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p070.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p071.webp"
    ],
    "lesson_id": "g6soc_01_08"
   },
@@ -2166,7 +2050,7 @@
    "title": "الجوانب الحضاريه للدولتين السعوديتين الاولي والثانيه",
    "pages": [
     67,
-    69
+    73
    ],
    "page_list": [
     67,
@@ -2176,12 +2060,20 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p067.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p068.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p069.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p069.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p070.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p071.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p072.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p073.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p067.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p068.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p069.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p069.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p070.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p071.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p072.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p073.webp"
    ],
    "lesson_id": "g6soc_01_09"
   },
@@ -2202,20 +2094,8 @@
     79,
     80
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p076.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p077.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p078.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p079.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p080.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p076.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p077.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p078.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p079.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p080.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -2239,30 +2119,8 @@
     89,
     90
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p081.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p082.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p083.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p084.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p085.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p086.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p087.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p088.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p089.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p090.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p081.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p082.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p083.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p084.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p085.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p086.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p087.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p088.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p089.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p090.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -2305,7 +2163,7 @@
    "title": "ملوك المملكه العربيه السعوديه )الملك خالد -الملك فهد -الملك عبداالله(",
    "pages": [
     96,
-    103
+    107
    ],
    "page_list": [
     96,
@@ -2325,7 +2183,11 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p100.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p101.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p102.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p103.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p103.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p104.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p105.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p106.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t1/p107.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p096.webp",
@@ -2335,7 +2197,11 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p100.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p101.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p102.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p103.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p103.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p104.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p105.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p106.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t1/p107.webp"
    ],
    "lesson_id": "g6soc_01_13"
   },
@@ -2442,8 +2308,8 @@
    "unit": "الوحده السادسه",
    "title": "رؤيه المملكه",
    "pages": [
-    132,
-    134
+    134,
+    138
    ],
    "page_list": [
     132,
@@ -2451,14 +2317,18 @@
     134
    ],
    "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p132.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p133.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p134.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p134.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p135.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p136.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p137.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p138.webp"
    ],
    "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p132.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p133.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p134.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p134.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p135.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p136.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p137.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p138.webp"
    ],
    "lesson_id": "g6soc_02_17"
   },
@@ -2470,7 +2340,7 @@
    "title": "برامج تحقيق رؤيه المملكه",
    "pages": [
     135,
-    138
+    137
    ],
    "page_list": [
     135,
@@ -2481,14 +2351,12 @@
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p135.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p136.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p137.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p138.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p137.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p135.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p136.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p137.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p138.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p137.webp"
    ],
    "lesson_id": "g6soc_02_18"
   },
@@ -2614,7 +2482,7 @@
    "title": "الضرائب",
    "pages": [
     160,
-    164
+    163
    ],
    "page_list": [
     160,
@@ -2627,15 +2495,13 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p160.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p161.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p162.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p163.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p164.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p163.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p160.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p161.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p162.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p163.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p164.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p163.webp"
    ],
    "lesson_id": "g6soc_02_24"
   },
@@ -2761,7 +2627,7 @@
    "title": "المشاركه المجتمعيه",
    "pages": [
     184,
-    186
+    185
    ],
    "page_list": [
     184,
@@ -2770,13 +2636,11 @@
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p184.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p185.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p186.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g6/t2/p185.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p184.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p185.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p186.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g6/t2/p185.webp"
    ],
    "lesson_id": "g6soc_02_29"
   },
@@ -3559,7 +3423,7 @@
    "title": "المواطن واالمن الوطني",
    "pages": [
     229,
-    232
+    235
    ],
    "page_list": [
     229,
@@ -3571,13 +3435,19 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g7/t2/p229.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g7/t2/p230.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g7/t2/p231.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g7/t2/p232.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g7/t2/p232.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g7/t2/p233.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g7/t2/p234.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g7/t2/p235.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p229.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p230.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p231.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p232.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p232.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p233.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p234.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g7/t2/p235.webp"
    ],
    "lesson_id": "g7so_07_05"
   },
@@ -4245,7 +4115,7 @@
    "unit": "الوحده السابعه",
    "title": "الخصائ ص الطبيعي ه للعال م العرب ي والاس لامي",
    "pages": [
-    226,
+    228,
     235
    ],
    "page_list": [
@@ -4261,8 +4131,6 @@
     235
    ],
    "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p226.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p227.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p228.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p229.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p230.webp",
@@ -4273,8 +4141,6 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p235.webp"
    ],
    "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p226.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p227.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p228.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p229.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p230.webp",
@@ -4294,7 +4160,7 @@
    "title": "الخصائص البش ريه للعال م العربي والاس لامي",
    "pages": [
     236,
-    244
+    243
    ],
    "page_list": [
     236,
@@ -4315,8 +4181,7 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p240.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p241.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p242.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p243.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p244.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g8/t2/p243.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p236.webp",
@@ -4326,8 +4191,7 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p240.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p241.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p242.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p243.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p244.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g8/t2/p243.webp"
    ],
    "lesson_id": "g8so_07_26"
   },
@@ -4431,8 +4295,8 @@
    "unit": "الوحده االويل",
    "title": "الموقع",
    "pages": [
-    18,
-    28
+    12,
+    17
    ],
    "page_list": [
     18,
@@ -4446,6 +4310,40 @@
     26,
     27,
     28
+   ],
+   "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p012.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p013.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p014.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p015.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p016.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p017.webp"
+   ],
+   "images_cdn": [
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p012.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p013.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p014.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p015.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p016.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p017.webp"
+   ],
+   "lesson_id": "g9so_01_01"
+  },
+  {
+   "subject": "social",
+   "grade": 9,
+   "term": 1,
+   "unit": "الوحده االويل",
+   "title": "مظاهر التضاريس",
+   "pages": [
+    18,
+    28
+   ],
+   "page_list": [
+    29,
+    30,
+    31,
+    32
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p018.webp",
@@ -4473,36 +4371,6 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p027.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p028.webp"
    ],
-   "lesson_id": "g9so_01_01"
-  },
-  {
-   "subject": "social",
-   "grade": 9,
-   "term": 1,
-   "unit": "الوحده االويل",
-   "title": "مظاهر التضاريس",
-   "pages": [
-    29,
-    32
-   ],
-   "page_list": [
-    29,
-    30,
-    31,
-    32
-   ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p029.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p030.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p031.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p032.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p029.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p030.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p031.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p032.webp"
-   ],
    "lesson_id": "g9so_01_02"
   },
   {
@@ -4525,26 +4393,8 @@
     39,
     40
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p033.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p034.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p035.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p036.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p037.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p038.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p039.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p040.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p033.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p034.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p035.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p036.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p037.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p038.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p039.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p040.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -4563,20 +4413,8 @@
     44,
     45
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p041.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p042.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p043.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p044.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p045.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p041.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p042.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p043.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p044.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p045.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -4597,24 +4435,8 @@
     51,
     52
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p046.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p047.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p048.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p049.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p050.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p051.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p052.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p046.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p047.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p048.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p049.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p050.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p051.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p052.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -4633,20 +4455,8 @@
     56,
     57
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p053.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p054.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p055.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p056.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p057.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p053.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p054.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p055.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p056.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p057.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -4655,8 +4465,8 @@
    "unit": "الدرس الرقمي",
    "title": "المياه",
    "pages": [
-    67,
-    74
+    60,
+    66
    ],
    "page_list": [
     67,
@@ -4667,6 +4477,45 @@
     72,
     73,
     74
+   ],
+   "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p060.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p061.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p062.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p063.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p064.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p065.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p066.webp"
+   ],
+   "images_cdn": [
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p060.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p061.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p062.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p063.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p064.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p065.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p066.webp"
+   ],
+   "lesson_id": "g9so_02_07"
+  },
+  {
+   "subject": "social",
+   "grade": 9,
+   "term": 1,
+   "unit": "الدرس الرقمي",
+   "title": "النفط والغاز والمعادن",
+   "pages": [
+    67,
+    74
+   ],
+   "page_list": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p067.webp",
@@ -4688,26 +4537,23 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p073.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p074.webp"
    ],
-   "lesson_id": "g9so_02_07"
+   "lesson_id": "g9so_02_08"
   },
   {
    "subject": "social",
    "grade": 9,
    "term": 1,
    "unit": "الدرس الرقمي",
-   "title": "النفط والغاز والمعادن",
+   "title": "الصناعه والتجاره",
    "pages": [
     75,
     81
    ],
    "page_list": [
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81
+    82,
+    83,
+    84,
+    85
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p075.webp",
@@ -4727,23 +4573,26 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p080.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p081.webp"
    ],
-   "lesson_id": "g9so_02_08"
+   "lesson_id": "g9so_02_09"
   },
   {
    "subject": "social",
    "grade": 9,
    "term": 1,
    "unit": "الدرس الرقمي",
-   "title": "الصناعه والتجاره",
+   "title": "السياحه",
    "pages": [
     82,
     85
    ],
    "page_list": [
-    82,
-    83,
-    84,
-    85
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p082.webp",
@@ -4756,45 +4605,6 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p083.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p084.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p085.webp"
-   ],
-   "lesson_id": "g9so_02_09"
-  },
-  {
-   "subject": "social",
-   "grade": 9,
-   "term": 1,
-   "unit": "الدرس الرقمي",
-   "title": "السياحه",
-   "pages": [
-    86,
-    92
-   ],
-   "page_list": [
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92
-   ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p086.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p087.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p088.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p089.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p090.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p091.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p092.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p086.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p087.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p088.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p089.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p090.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p091.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p092.webp"
    ],
    "lesson_id": "g9so_02_10"
   },
@@ -4815,20 +4625,8 @@
     96,
     97
    ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p093.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p094.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p095.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p096.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p097.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p093.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p094.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p095.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p096.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p097.webp"
-   ]
+   "images": [],
+   "images_cdn": []
   },
   {
    "subject": "social",
@@ -4901,7 +4699,7 @@
    "title": "التنميه الاجتماعيه",
    "pages": [
     113,
-    122
+    116
    ],
    "page_list": [
     113,
@@ -4919,25 +4717,13 @@
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p113.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p114.webp",
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p115.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p116.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p117.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p118.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p119.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p120.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p121.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p122.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t1/p116.webp"
    ],
    "images_cdn": [
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p113.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p114.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p115.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p116.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p117.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p118.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p119.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p120.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p121.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p122.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t1/p116.webp"
    ],
    "lesson_id": "g9so_03_15"
   },
@@ -4993,8 +4779,8 @@
    "unit": "ه :الهويه الوطنيه",
    "title": "اسس المملكه العربيه السعوديه",
    "pages": [
-    181,
-    185
+    174,
+    180
    ],
    "page_list": [
     181,
@@ -5002,6 +4788,42 @@
     183,
     184,
     185
+   ],
+   "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p174.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p175.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p176.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p177.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p178.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p179.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p180.webp"
+   ],
+   "images_cdn": [
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p174.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p175.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p176.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p177.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p178.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p179.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p180.webp"
+   ],
+   "lesson_id": "g9so_05_24"
+  },
+  {
+   "subject": "social",
+   "grade": 9,
+   "term": 2,
+   "unit": "ه :الهويه الوطنيه",
+   "title": "الهويه الوطنيه",
+   "pages": [
+    181,
+    185
+   ],
+   "page_list": [
+    186,
+    187,
+    188,
+    189
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p181.webp",
@@ -5017,23 +4839,24 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p184.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p185.webp"
    ],
-   "lesson_id": "g9so_05_24"
+   "lesson_id": "g9so_05_25"
   },
   {
    "subject": "social",
    "grade": 9,
    "term": 2,
    "unit": "ه :الهويه الوطنيه",
-   "title": "الهويه الوطنيه",
+   "title": "يوم التاسيس",
    "pages": [
     186,
     189
    ],
    "page_list": [
-    186,
-    187,
-    188,
-    189
+    190,
+    191,
+    192,
+    193,
+    194
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p186.webp",
@@ -5047,24 +4870,24 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p188.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p189.webp"
    ],
-   "lesson_id": "g9so_05_25"
+   "lesson_id": "g9so_05_26"
   },
   {
    "subject": "social",
    "grade": 9,
    "term": 2,
    "unit": "ه :الهويه الوطنيه",
-   "title": "يوم التاسيس",
+   "title": "اليوم الوطني",
    "pages": [
     190,
     194
    ],
    "page_list": [
-    190,
-    191,
-    192,
-    193,
-    194
+    195,
+    196,
+    197,
+    198,
+    199
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p190.webp",
@@ -5080,24 +4903,23 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p193.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p194.webp"
    ],
-   "lesson_id": "g9so_05_26"
+   "lesson_id": "g9so_05_27"
   },
   {
    "subject": "social",
    "grade": 9,
    "term": 2,
    "unit": "ه :الهويه الوطنيه",
-   "title": "اليوم الوطني",
+   "title": "يوم ال ع لم",
    "pages": [
     195,
     199
    ],
    "page_list": [
-    195,
-    196,
-    197,
-    198,
-    199
+    200,
+    201,
+    202,
+    203
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p195.webp",
@@ -5113,23 +4935,23 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p198.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p199.webp"
    ],
-   "lesson_id": "g9so_05_27"
+   "lesson_id": "g9so_05_28"
   },
   {
    "subject": "social",
    "grade": 9,
    "term": 2,
    "unit": "ه :الهويه الوطنيه",
-   "title": "يوم ال ع لم",
+   "title": "الاوسمه السعوديه",
    "pages": [
     200,
     203
    ],
    "page_list": [
-    200,
-    201,
-    202,
-    203
+    204,
+    205,
+    206,
+    207
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p200.webp",
@@ -5143,36 +4965,6 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p202.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p203.webp"
    ],
-   "lesson_id": "g9so_05_28"
-  },
-  {
-   "subject": "social",
-   "grade": 9,
-   "term": 2,
-   "unit": "ه :الهويه الوطنيه",
-   "title": "الاوسمه السعوديه",
-   "pages": [
-    204,
-    207
-   ],
-   "page_list": [
-    204,
-    205,
-    206,
-    207
-   ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p204.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p205.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p206.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p207.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p204.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p205.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p206.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p207.webp"
-   ],
    "lesson_id": "g9so_05_29"
   },
   {
@@ -5182,8 +4974,8 @@
    "unit": "الوحده السادسه",
    "title": "انواع الخرائط",
    "pages": [
-    217,
-    224
+    210,
+    216
    ],
    "page_list": [
     217,
@@ -5194,6 +4986,43 @@
     222,
     223,
     224
+   ],
+   "images": [
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p210.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p211.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p212.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p213.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p214.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p215.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p216.webp"
+   ],
+   "images_cdn": [
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p210.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p211.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p212.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p213.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p214.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p215.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p216.webp"
+   ],
+   "lesson_id": "g9so_06_30"
+  },
+  {
+   "subject": "social",
+   "grade": 9,
+   "term": 2,
+   "unit": "الوحده السادسه",
+   "title": "عناصر الخريطه",
+   "pages": [
+    217,
+    224
+   ],
+   "page_list": [
+    225,
+    226,
+    227,
+    228,
+    229
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p217.webp",
@@ -5215,24 +5044,25 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p223.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p224.webp"
    ],
-   "lesson_id": "g9so_06_30"
+   "lesson_id": "g9so_06_31"
   },
   {
    "subject": "social",
    "grade": 9,
    "term": 2,
    "unit": "الوحده السادسه",
-   "title": "عناصر الخريطه",
+   "title": "الصور الجويه واستعمالاتها",
    "pages": [
     225,
     229
    ],
    "page_list": [
-    225,
-    226,
-    227,
-    228,
-    229
+    230,
+    231,
+    232,
+    233,
+    234,
+    235
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p225.webp",
@@ -5248,25 +5078,26 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p228.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p229.webp"
    ],
-   "lesson_id": "g9so_06_31"
+   "lesson_id": "g9so_06_32"
   },
   {
    "subject": "social",
    "grade": 9,
    "term": 2,
    "unit": "الوحده السادسه",
-   "title": "الصور الجويه واستعمالاتها",
+   "title": "التقنيات الحديثه؛ نظام تحديد المواقع العالمي )(GPS",
    "pages": [
     230,
     235
    ],
    "page_list": [
-    230,
-    231,
-    232,
-    233,
-    234,
-    235
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242
    ],
    "images": [
     "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p230.webp",
@@ -5284,45 +5115,6 @@
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p234.webp",
     "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p235.webp"
    ],
-   "lesson_id": "g9so_06_32"
-  },
-  {
-   "subject": "social",
-   "grade": 9,
-   "term": 2,
-   "unit": "الوحده السادسه",
-   "title": "التقنيات الحديثه؛ نظام تحديد المواقع العالمي )(GPS",
-   "pages": [
-    236,
-    242
-   ],
-   "page_list": [
-    236,
-    237,
-    238,
-    239,
-    240,
-    241,
-    242
-   ],
-   "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p236.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p237.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p238.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p239.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p240.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p241.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p242.webp"
-   ],
-   "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p236.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p237.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p238.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p239.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p240.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p241.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p242.webp"
-   ],
    "lesson_id": "g9so_06_33"
   },
   {
@@ -5332,8 +5124,8 @@
    "unit": "الوحده السادسه",
    "title": "علم المساحه",
    "pages": [
-    243,
-    313
+    236,
+    242
    ],
    "page_list": [
     243,
@@ -5409,150 +5201,22 @@
     313
    ],
    "images": [
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p243.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p244.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p245.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p246.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p247.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p248.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p249.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p250.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p251.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p252.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p253.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p254.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p255.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p256.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p257.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p258.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p259.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p260.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p261.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p262.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p263.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p264.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p265.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p266.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p267.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p268.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p269.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p270.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p271.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p272.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p273.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p274.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p275.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p276.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p277.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p278.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p279.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p280.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p281.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p282.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p283.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p284.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p285.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p286.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p287.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p288.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p289.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p290.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p291.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p292.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p293.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p294.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p295.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p296.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p297.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p298.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p299.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p300.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p301.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p302.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p303.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p304.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p305.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p306.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p307.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p308.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p309.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p310.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p311.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p312.webp",
-    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p313.webp"
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p236.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p237.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p238.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p239.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p240.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p241.webp",
+    "https://workjobs1724-edu.github.io/manahij-img-social/pages/g9/t2/p242.webp"
    ],
    "images_cdn": [
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p243.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p244.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p245.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p246.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p247.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p248.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p249.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p250.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p251.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p252.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p253.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p254.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p255.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p256.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p257.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p258.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p259.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p260.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p261.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p262.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p263.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p264.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p265.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p266.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p267.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p268.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p269.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p270.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p271.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p272.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p273.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p274.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p275.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p276.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p277.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p278.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p279.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p280.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p281.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p282.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p283.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p284.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p285.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p286.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p287.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p288.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p289.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p290.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p291.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p292.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p293.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p294.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p295.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p296.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p297.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p298.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p299.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p300.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p301.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p302.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p303.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p304.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p305.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p306.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p307.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p308.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p309.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p310.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p311.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p312.webp",
-    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p313.webp"
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p236.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p237.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p238.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p239.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p240.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p241.webp",
+    "https://cdn.jsdelivr.net/gh/workjobs1724-edu/manahij-img-social@main/pages/g9/t2/p242.webp"
    ],
    "lesson_id": "g9so_06_34"
   }
